@@ -1,0 +1,272 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Topbar */
+.topbar {
+  background: #1e3c72;
+  color: white;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.topbar .contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.topbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta a {
+  margin: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  background: white;
+  color: #2a5298;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.cta a:hover {
+  background: #e0e0e0;
+}
+
+/* Section Layout */
+section {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1e3c72;
+}
+
+/* About Section */
+.about p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Projects */
+.project-card {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-left: 5px solid #2a5298;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 5px;
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+  color: #2a5298;
+}
+
+.project-card p {
+  margin-bottom: 1rem;
+}
+
+.project-card ul {
+  padding-left: 1.2rem;
+  list-style-type: disc;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #2a5298;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+/* Skills Grid */
+.skills .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skills .grid div {
+  background: white;
+  padding: 0.75rem;
+  text-align: center;
+  border-left: 5px solid #1e3c72;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.contact-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.contact-card i {
+  font-size: 2.5rem;
+  color: #2a5298;
+  margin-bottom: 0.5rem;
+}
+
+.contact-card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #1e3c72;
+}
+
+.contact-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eee;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 2rem;
+}
+
+.reviews {
+  padding: 4rem 2rem;
+  background: #f0f4f8;
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 2rem;
+  color: #1e3c72;
+  margin-bottom: 2rem;
+}
+
+.review-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.review-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-style: italic;
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+}
+
+.review-card h4 {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2a5298;
+}
+
+.skills-matrix {
+  padding: 4rem 2rem;
+  background: #f9f9fb;
+  text-align: center;
+}
+
+.skills-matrix h2 {
+  font-size: 2.2rem;
+  color: #1e3c72;
+  margin-bottom: 2rem;
+}
+
+.skills-category {
+  margin-bottom: 3rem;
+}
+
+.skills-category h3 {
+  font-size: 1.4rem;
+  color: #2a5298;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.skill-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
